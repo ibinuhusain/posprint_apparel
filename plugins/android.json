@@ -1,0 +1,35 @@
+{
+  "prepare_queue": {
+    "installed": [],
+    "uninstalled": []
+  },
+  "config_munge": {
+    "files": {}
+  },
+  "installed_plugins": {
+    "cordova-plugin-inappbrowser": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    },
+    "cordova-plugin-network-information": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    },
+    "cordova-plugin-wkwebview-engine": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    },
+    "@makiwin/cordova-plugin-cookie-manager": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    },
+    "cordova-plugin-printer": {
+      "ANDROID_SUPPORT_V4_VERSION": "28.+",
+      "PACKAGE_NAME": "com.apparels.collection"
+    },
+    "cordova-plugin-androidx-adapter": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    }
+  },
+  "dependent_plugins": {
+    "cordova-plugin-pos-printer": {
+      "PACKAGE_NAME": "com.apparels.collection"
+    }
+  }
+}

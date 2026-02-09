@@ -1,0 +1,24 @@
+{
+    "name": "cordova-plugin-pos-printer",
+    "version": "1.0.0",
+    "description": "Cordova plugin for POS thermal printers",
+    "cordova": {
+        "id": "cordova-plugin-pos-printer",
+        "platforms": [
+            "android"
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "your-repo-url"
+    },
+    "keywords": [
+        "ecosystem:cordova",
+        "cordova-android",
+        "printer",
+        "pos",
+        "thermal"
+    ],
+    "author": "Your Name",
+    "license": "MIT"
+}
